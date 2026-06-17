@@ -1,0 +1,42 @@
+﻿{
+  "name": "SocialXRClub.Environment",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "Unity.TextMeshPro",
+    "SocialXRClub.Core",
+    "SocialXRClub.OdinExtensions",
+    "PurrNet.Runtime",
+    "SocialXRClub.NativeUtils",
+    "SocialXRClub.External.Signals",
+    "SocialXRClub.XRTools",
+    "SocialXRClub.Networking",
+    "Unity.XR.Interaction.Toolkit",
+    "SocialXRClub.VisualPresets",
+    "SocialXRClub.Utils",
+    "SocialXRClub.AssetTranslation",
+    "SocialXRClub.Utils.Loading",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "UniTask.Addressables",
+    "SocialXRClub.AddressableAssets",
+    "SocialXRClub.Input",
+    "SocialXRClub.AppLoading"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": true,
+  "defineConstraints": [
+    "XR_INTERACTION_TOOLKIT"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.xr.interaction.toolkit",
+      "expression": "",
+      "define": "XR_INTERACTION_TOOLKIT"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,40 @@
+{
+    "name": "SocialXRClub.GeoToolkit",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.Mathematics",
+        "GeoJSON.NET",
+        "Unity.TextMeshPro",
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.External.CoordinateSharp",
+        "SocialXRClub.External.ProjNet",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.Utils",
+        "SocialXRClub.External.TriangleNet",
+        "Unity.Formats.Fbx.Editor",
+        "SocialXRClub.ScriptableArchitecture",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.virgis.geojson.net",
+            "expression": "",
+            "define": "GEO_JSON"
+        },
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "",
+            "define": "XR_TOOLKIT"
+        }
+    ],
+    "noEngineReferences": false
+}

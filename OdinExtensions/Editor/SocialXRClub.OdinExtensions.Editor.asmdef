@@ -1,0 +1,39 @@
+{
+    "name": "SocialXRClub.OdinExtensions.Editor",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.EditorUtils",
+        "Unity.Addressables",
+        "Unity.EditorCoroutines.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "Sirenix.OdinInspector.Attributes.dll",
+        "Sirenix.OdinInspector.Editor.dll",
+        "Sirenix.Utilities.dll",
+        "Sirenix.Utilities.Editor.dll",
+        "Sirenix.Serialization.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.addressables",
+            "expression": "",
+            "define": "ADDRESSABLES"
+        },
+        {
+            "name": "com.unity.editorcoroutines",
+            "expression": "",
+            "define": "EDITOR_COROUTINES"
+        }
+    ],
+    "noEngineReferences": false
+}

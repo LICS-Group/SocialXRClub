@@ -1,0 +1,28 @@
+{
+    "name": "SocialXRClub.Avatars",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.AssetTranslation",
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.OdinExtensions",
+        "Unity.TextMeshPro",
+        "FishNet.Runtime",
+        "PurrNet.Runtime",
+        "Unity.ResourceManager",
+        "UniTask.Addressables",
+        "SocialXRClub.AddressableAssets",
+        "SocialXRClub.VisualPresets",
+        "SocialXRClub.EditorUtils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

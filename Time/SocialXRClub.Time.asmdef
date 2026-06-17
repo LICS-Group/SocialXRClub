@@ -1,0 +1,20 @@
+{
+    "name": "SocialXRClub.Time",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.Utils.Json",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "Unity.TextMeshPro",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

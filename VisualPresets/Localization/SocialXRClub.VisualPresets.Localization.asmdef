@@ -1,0 +1,28 @@
+﻿{
+  "name": "SocialXRClub.VisualPresets.Localization",
+  "rootNamespace": "",
+  "references": [
+    "SocialXRClub.VisualPresets",
+    "SocialXRClub.NativeUtils",
+    "Unity.TextMeshPro",
+    "SocialXRClub.Localization",
+    "Unity.Localization",
+    "Unity.Localization.Editor",
+    "SocialXRClub.Utils.Json"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.localization",
+      "expression": "",
+      "define": "UNITY_LOCALIZATION"
+    }
+  ],
+  "noEngineReferences": false
+}

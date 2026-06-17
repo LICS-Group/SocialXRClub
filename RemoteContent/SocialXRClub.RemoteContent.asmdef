@@ -1,0 +1,37 @@
+﻿{
+  "name": "SocialXRClub.RemoteContent",
+  "rootNamespace": "",
+  "references": [
+    "SocialXRClub.AppLoading",
+    "UniTask",
+    "SocialXRClub.Core",
+    "SocialXRClub.StateHandling",
+    "SocialXRClub.Utils",
+    "SocialXRClub.ServiceHub",
+    "FishNet.Runtime",
+    "PurrNet.Runtime",
+    "SocialXRClub.Http",
+    "Unity.TextMeshPro",
+    "SocialXRClub.Time",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.NativeUtils",
+    "UnityGLTFScripts",
+    "Unity.XR.Interaction.Toolkit",
+    "SocialXRClub.Procedural"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "org.khronos.unitygltf",
+      "expression": "",
+      "define": "UNITY_GLTF"
+    }
+  ],
+  "noEngineReferences": false
+}

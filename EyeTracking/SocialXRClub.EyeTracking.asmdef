@@ -1,0 +1,43 @@
+{
+    "name": "SocialXRClub.EyeTracking",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "SocialXRClub.Core",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.OdinExtensions",
+        "Oculus.VR",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.External.Promises",
+        "R3.Unity",
+        "Unity.XR.OpenXR",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "R3"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction.ovr",
+            "expression": "",
+            "define": "OCULUS_VR"
+        },
+        {
+            "name": "com.unity.xr.openxr",
+            "expression": "",
+            "define": "UNITY_OPEN_XR"
+        },
+        {
+            "name": "com.cysharp.r3",
+            "expression": "",
+            "define": "R3"
+        }
+    ],
+    "noEngineReferences": false
+}

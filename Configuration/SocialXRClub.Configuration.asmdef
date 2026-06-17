@@ -1,0 +1,23 @@
+{
+    "name": "SocialXRClub.Configuration",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.Utils",
+        "SocialXRClub.AppLoading",
+        "UniTask",
+        "Newtonsoft.Json.UnityConverters",
+        "SocialXRClub.Utils.Json",
+        "SocialXRClub.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

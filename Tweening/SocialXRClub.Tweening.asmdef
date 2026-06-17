@@ -1,0 +1,24 @@
+{
+    "name": "SocialXRClub.Tweening",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.EditorUtils",
+        "DOTween.Modules",
+        "Unity.TextMeshPro",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.Utils",
+        "SocialXRClub.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

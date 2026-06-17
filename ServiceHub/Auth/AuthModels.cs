@@ -1,0 +1,219 @@
+﻿// Author: Radim Holub
+// Created: 08.09.2025
+
+using System;
+using System.Collections.Generic;
+using Newtonsoft.Json;
+using UnityEngine;
+
+namespace SocialXRClub.ServiceHub.Auth
+{
+    // --------
+    // Requests
+    // --------
+    
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class LoginRequest
+    {
+        [JsonProperty("app_secret")]
+        [SerializeField]
+        private string _AppSecret;
+        
+        [JsonProperty("email")]
+        [SerializeField]
+        private string _Email;
+
+        [JsonProperty("password")]
+        [SerializeField]
+        private string _Password;
+
+        public LoginRequest(string appSecret, string email, string password)
+        {
+            _AppSecret = appSecret;
+            _Email = email;
+            _Password = password;
+        }
+    }
+
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class AnonymousLoginRequest
+    {
+        [JsonProperty("app_secret")]
+        [SerializeField]
+        private string _AppSecret;
+        
+        [JsonProperty("token")]
+        [SerializeField]
+        private string _Token;
+
+        public AnonymousLoginRequest(string appSecret, string token)
+        {
+            _AppSecret = appSecret;
+            _Token = token;
+        }
+    }
+
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class ServerLoginRequest
+    {
+        [JsonProperty("server_id")]
+        [SerializeField]
+        private string _ServerId;
+
+        [JsonProperty("secret")]
+        [SerializeField]
+        private string _ServerSecret;
+        
+        public ServerLoginRequest(string serverId, string serverSecret)
+        {
+            _ServerId = serverId;
+            _ServerSecret = serverSecret;
+        }
+    }
+    
+    // ---------
+    // Responses
+    // ---------
+    
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class LoginResponse
+    {
+        [JsonProperty("access_token")]
+        [SerializeField]
+        private string _AccessToken;
+
+        [JsonProperty("token_type")]
+        [SerializeField]
+        private string _TokenType;
+
+        [JsonProperty("expires_in")]
+        [SerializeField]
+        private int _ExpiresIn;
+
+        [JsonProperty("user")]
+        [SerializeField]
+        private AuthUserInfo _AuthUser;
+
+        public string AccessToken => _AccessToken;
+        public string TokenType => _TokenType;
+        public int ExpiresIn => _ExpiresIn;
+        public AuthUserInfo AuthUser => _AuthUser;
+    }
+    
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class AuthUserInfo
+    {
+        [JsonProperty("id")]
+        [SerializeField]
+        private string _Id;
+
+        [JsonProperty("email")]
+        [SerializeField]
+        private string _Email;
+
+        [JsonProperty("name")]
+        [SerializeField]
+        private string _Name;
+
+        [JsonProperty("roles")]
+        [SerializeField]
+        private List<string> _Roles;
+        
+        [JsonProperty("is_anonymous")]
+        [SerializeField]
+        private bool _IsAnonymous;
+
+        [JsonProperty("app_roles")]
+        [SerializeField]
+        private List<string> _AppRoles;
+
+        [JsonProperty("app_secret")]
+        [SerializeField]
+        private string _AppSecret;
+
+        public string Id => _Id;
+        public string Email => _Email;
+        public string Name => _Name;
+        public List<string> Roles => _Roles;
+        public bool IsAnonymous => _IsAnonymous;
+        public List<string> AppRoles => _AppRoles;
+        public string AppSecret => _AppSecret;
+    }
+
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class ServerLoginResponse
+    {
+        [JsonProperty("access_token")]
+        [SerializeField]
+        private string _AccessToken;
+
+        [JsonProperty("token_type")]
+        [SerializeField]
+        private string _TokenType;
+
+        [JsonProperty("expires_in")]
+        [SerializeField]
+        private int _ExpiresIn;
+        
+        [JsonProperty("server_id")]
+        [SerializeField]
+        private string _ServerId;
+        
+        [JsonProperty("name")]
+        [SerializeField]
+        private string _Name;
+        
+        [JsonProperty("app_secret")]
+        [SerializeField]
+        private string _AppSecret;
+
+        public string AccessToken => _AccessToken;
+        public string TokenType => _TokenType;
+        public int ExpiresIn => _ExpiresIn;
+        public string ServerId => _ServerId;
+        public string Name => _Name;
+        public string AppSecret => _AppSecret;
+    }
+
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class ServerCredentialResponse
+    {
+        [JsonProperty("id")]
+        [SerializeField]
+        private int _Id;
+
+        [JsonProperty("server_id")]
+        [SerializeField]
+        private string _ServerId;
+
+        [JsonProperty("name")]
+        [SerializeField]
+        private string _Name;
+
+        [JsonProperty("is_active")]
+        [SerializeField]
+        private bool _IsActive;
+
+        [JsonProperty("created_at")]
+        [SerializeField]
+        private DateTime _CreatedAt;
+
+        [JsonProperty("last_authenticated_at")]
+        [SerializeField]
+        private DateTime? _LastAuthenticatedAt;
+
+        public int Id => _Id;
+        public string ServerId => _ServerId;
+        public string Name => _Name;
+        public bool IsActive => _IsActive;
+        public DateTime CreatedAt => _CreatedAt;
+        public DateTime? LastAuthenticatedAt => _LastAuthenticatedAt;
+    }
+}

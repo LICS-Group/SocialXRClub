@@ -1,0 +1,37 @@
+{
+    "name": "SocialXRClub.Input",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.ScriptableArchitecture",
+        "SocialXRClub.Core",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.Conditions",
+        "SocialXRClub.Utils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "",
+            "define": "XR_INTERACTION_TOOLKIT"
+        },
+        {
+            "name": "com.unity.xr.hands",
+            "expression": "",
+            "define": "XR_HANDS"
+        }
+    ],
+    "noEngineReferences": false
+}

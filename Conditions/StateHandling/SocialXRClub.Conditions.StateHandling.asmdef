@@ -1,0 +1,18 @@
+﻿{
+  "name": "SocialXRClub.Conditions.StateHandling",
+  "rootNamespace": "",
+  "references": [
+    "SocialXRClub.StateHandling",
+    "SocialXRClub.Conditions",
+    "SocialXRClub.OdinExtensions"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

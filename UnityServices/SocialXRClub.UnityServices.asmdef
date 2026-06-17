@@ -1,0 +1,26 @@
+﻿{
+  "name": "SocialXRClub.UnityServices",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "SocialXRClub.Core",
+    "Unity.Services.Authentication",
+    "Unity.Services.Core",
+    "SocialXRClub.AppLoading"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": ["UNITY_AUTH"],
+  "versionDefines": [
+    {
+      "name": "com.unity.services.authentication",
+      "expression": "",
+      "define": "UNITY_AUTH"
+    }
+  ],
+  "noEngineReferences": false
+}

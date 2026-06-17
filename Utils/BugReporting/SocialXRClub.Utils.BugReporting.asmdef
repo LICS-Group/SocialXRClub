@@ -1,0 +1,23 @@
+{
+    "name": "SocialXRClub.Utils.BugReporting",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.Core",
+        "DOTween.Modules",
+        "SocialXRClub.External.Discord",
+        "SocialXRClub.Utils",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.StateHandling",
+        "StompyRobot.SRDebugger",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

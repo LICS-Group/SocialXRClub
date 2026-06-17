@@ -1,0 +1,34 @@
+﻿// Author: František Holubec
+// Created: 22.01.2026
+
+using SocialXRClub.Core;
+using SocialXRClub.Networking.Players;
+using SocialXRClub.Utils.Activations;
+using UnityEngine;
+
+namespace SocialXRClub.Avatars.Networking
+{
+    public class SummonPlayersButton : MonoBehaviour
+    {
+        [SerializeReference]
+        private IActivation _Activation;
+        
+        private void Awake()
+        {
+            _Activation?.RegisterActivationListener(OnActivated);
+        }
+        
+        private void OnDestroy()
+        {
+            _Activation?.UnregisterActivationListener(OnActivated);
+        }
+
+        private void OnActivated()
+        {
+            if (AppCore.Services.TryGet<NetworkPlayerManager>(out var networkPlayerManager))
+            {
+                networkPlayerManager.LocalPlayer.GetComponent<NetworkAvatarPlayerController>().SummonPlayersToMe();
+            }
+        }
+    }
+}

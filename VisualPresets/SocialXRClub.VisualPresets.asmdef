@@ -1,0 +1,23 @@
+﻿{
+  "name": "SocialXRClub.VisualPresets",
+  "rootNamespace": "",
+  "references": [
+    "Unity.TextMeshPro",
+    "SocialXRClub.Core",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.NativeUtils",
+    "SocialXRClub.EditorUtils",
+    "SocialXRClub.Utils.Json",
+    "SocialXRClub.DataStructures",
+    "SocialXRClub.AssetTranslation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

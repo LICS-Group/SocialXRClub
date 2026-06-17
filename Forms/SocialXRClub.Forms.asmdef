@@ -1,0 +1,39 @@
+{
+    "name": "SocialXRClub.Forms",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "UniTask.Addressables",
+        "Unity.Addressables",
+        "Unity.ResourceManager",
+        "Unity.TextMeshPro",
+        "FishNet.Runtime",
+        "PurrNet.Runtime",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.VisualPresets",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.Utils",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.AssetTranslation",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.AddressableAssets",
+        "SocialXRClub.UIElements",
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.Time"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.joshclose.csvhelper",
+            "expression": "",
+            "define": "CSV_HELPER"
+        }
+    ],
+    "noEngineReferences": false
+}

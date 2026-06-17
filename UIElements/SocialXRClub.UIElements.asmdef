@@ -1,0 +1,25 @@
+{
+    "name": "SocialXRClub.UIElements",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.Tweening",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.OdinExtensions.Editor",
+        "SocialXRClub.VisualPresets",
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.Utils",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "SocialXRClub.SceneManagement",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.AddressableAssets",
+    "SocialXRClub.Utils",
+    "SocialXRClub.AssetTranslation",
+    "Mirror"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.addressables",
+      "expression": "",
+      "define": "ADDRESSABLES"
+    }
+  ],
+  "noEngineReferences": false
+}

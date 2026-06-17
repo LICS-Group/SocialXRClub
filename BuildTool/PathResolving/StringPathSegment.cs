@@ -1,0 +1,21 @@
+﻿// Author: František Holubec
+// Created: 21.03.2025
+
+using System;
+using Sirenix.OdinInspector;
+using UnityEngine;
+
+namespace SocialXRClub.BuildTool.PathResolving
+{
+    [Serializable]
+    public class StringPathSegment : ABuildPathSegment
+    {
+        [HideLabel]
+        [SerializeField]
+        [LabelText("String")]
+        public string _Value;
+
+        public override string GetValue(BuildPreset preset) => _Value;
+        protected override bool HideLabel => true;
+    }
+}

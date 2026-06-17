@@ -1,0 +1,17 @@
+﻿{
+  "name": "SocialXRClub.Conditions",
+  "rootNamespace": "",
+  "references": [
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.Utils.Cysharp"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

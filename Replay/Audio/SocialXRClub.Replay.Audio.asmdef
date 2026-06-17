@@ -1,0 +1,34 @@
+{
+    "name": "SocialXRClub.Replay.Audio",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.Core",
+        "SocialXRClub.Audio",
+        "SocialXRClub.Replay",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.Utils.Cysharp",
+        "UniTask",
+        "Adrenak.UniVoice.Runtime",
+        "Adrenak.UniMic.Runtime",
+        "FishNet.Runtime",
+        "PurrNet.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNIVOICE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.adrenak.univoice",
+            "expression": "",
+            "define": "UNIVOICE"
+        }
+    ],
+    "noEngineReferences": false
+}

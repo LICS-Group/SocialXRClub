@@ -1,0 +1,28 @@
+{
+    "name": "SocialXRClub.AssetTranslation",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.Utils",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.Utils.Json",
+        "FishNet.Runtime",
+        "PurrNet.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.cysharp.memorypack",
+            "expression": "",
+            "define": "MEMORY_PACK"
+        }
+    ],
+    "noEngineReferences": false
+}

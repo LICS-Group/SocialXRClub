@@ -1,0 +1,36 @@
+﻿{
+  "name": "SocialXRClub.MenuScreen",
+  "rootNamespace": "",
+  "references": [
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "UniTask",
+    "UniTask.Addressables",
+    "SocialXRClub.Core",
+    "SocialXRClub.AddressableAssets",
+    "SocialXRClub.NativeUtils",
+    "SocialXRClub.AssetTranslation",
+    "SocialXRClub.VisualPresets",
+    "SocialXRClub.Utils",
+    "SocialXRClub.StateHandling",
+    "SocialXRClub.External.Signals",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.UIElements",
+    "SocialXRClub.EditorUtils"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": ["ADDRESSABLES"],
+  "versionDefines": [
+    {
+      "name": "com.unity.addressables",
+      "expression": "",
+      "define": "ADDRESSABLES"
+    }
+  ],
+  "noEngineReferences": false
+}

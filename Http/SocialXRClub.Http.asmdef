@@ -1,0 +1,18 @@
+﻿{
+  "name": "SocialXRClub.Http",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "SocialXRClub.External.DomainReloadHelper",
+    "SocialXRClub.Utils.Json"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

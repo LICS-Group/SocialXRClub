@@ -1,0 +1,73 @@
+{
+    "name": "SocialXRClub.Networking",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "SocialXRClub.Core",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.External.ParrelSync",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.External.ToolbarExtensions",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.AddressableAssets",
+        "SocialXRClub.Utils",
+        "SocialXRClub.SceneManagement",
+        "SocialXRClub.AssetTranslation",
+        "Unity.Addressables",
+        "Unity.ResourceManager",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.Interaction.Toolkit.Editor",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.Avatars",
+        "SocialXRClub.XRTools",
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.External.Promises",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.ScriptableArchitecture",
+        "PurrNet.Runtime",
+        "PurrNet.UTP.Runtime",
+        "Unity.Services.Core",
+        "Unity.Services.Authentication",
+        "Unity.Services.Multiplayer",
+        "Unity.Collections",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.Console",
+        "SocialXRClub.Time",
+        "SocialXRClub.Input",
+        "SocialXRClub.Configuration",
+        "SocialXRClub.ServiceHub",
+        "SocialXRClub.Http",
+        "UnityNetworkDiscovery",
+        "SocialXRClub.UnityServices",
+        "Unity.Mathematics",
+        "SocialXRClub.UIElements",
+        "FishNet.Runtime",
+        "SocialXRClub.UIElements.RecyclableScroller"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.transport",
+            "expression": "",
+            "define": "UNITY_TRANSPORT"
+        },
+        {
+            "name": "com.unity.services.multiplayer",
+            "expression": "",
+            "define": "UNITY_MULTIPLAYER"
+        },
+        {
+            "name": "com.veriorpies.parrelsync",
+            "expression": "",
+            "define": "PARREL_SYNC"
+        }
+    ],
+    "noEngineReferences": false
+}

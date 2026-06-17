@@ -1,0 +1,52 @@
+﻿// Author: Michal Petr
+// Created: 03.03.2026
+
+using System;
+using SocialXRClub.UIElements.Tooltips;
+using SocialXRClub.VisualPresets.Switchers;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace SocialXRClub.MenuScreen
+{
+    public class WidgetDefinitionDisplay : MonoBehaviour
+    {
+        [SerializeField]
+        private VisualSwitcher _Switcher;
+
+        [SerializeField]
+        private Button _OpenButton;
+        
+        [SerializeField]
+        private TooltipTrigger _TooltipTrigger;
+        
+        public WidgetDefinition Definition { get; private set; }
+        public event Action<WidgetDefinition> OnClick = delegate { };
+
+        private void Awake()
+        {
+            _OpenButton.onClick.AddListener(OnOpenButtonClicked);
+        }
+
+        private void OnDestroy()
+        {
+            _OpenButton?.onClick.RemoveListener(OnOpenButtonClicked);
+        }
+
+        public void SetDefinition(WidgetDefinition definition)
+        {
+            if (definition == null)
+                return;
+            
+            Definition = definition;
+            _Switcher.Apply(definition.Visual);
+            if (_TooltipTrigger)
+                _TooltipTrigger.SetPreset(definition.Visual);
+        }
+
+        private void OnOpenButtonClicked()
+        {
+            OnClick?.Invoke(Definition);
+        }
+    }
+}

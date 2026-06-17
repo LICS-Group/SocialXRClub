@@ -1,0 +1,44 @@
+{
+    "name": "SocialXRClub.StagePlay",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "EnhancedScroller",
+        "FishNet.Runtime",
+        "Unity.TextMeshPro",
+        "Unity.XR.Interaction.Toolkit",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.Core",
+        "SocialXRClub.Utils.Json",
+        "SocialXRClub.ScriptableArchitecture",
+        "SocialXRClub.XRTools",
+        "SocialXRClub.Utils",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.AssetTranslation",
+        "PurrNet.Runtime",
+        "SocialXRClub.UIElements.RecyclableScroller"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": ["XR_INTERACTION_TOOLKIT"],
+    "versionDefines": [
+        {
+            "name": "com.joshclose.csvhelper",
+            "expression": "",
+            "define": "CSV_HELPER"
+        },
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "",
+            "define": "XR_INTERACTION_TOOLKIT"
+        }
+        
+    ],
+    "noEngineReferences": false
+}

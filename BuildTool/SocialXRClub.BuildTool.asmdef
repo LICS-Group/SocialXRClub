@@ -1,0 +1,41 @@
+{
+    "name": "SocialXRClub.BuildTool",
+    "rootNamespace": "",
+    "references": [
+        "Unity.EditorCoroutines.Editor",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.Core",
+        "SocialXRClub.OdinExtensions.Editor",
+        "SocialXRClub.External.ToolbarExtensions",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.DataStructures"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "Sirenix.OdinInspector.Editor.dll",
+        "Sirenix.OdinInspector.Attributes.dll",
+        "Sirenix.Serialization.dll",
+        "Sirenix.Utilities.dll",
+        "Sirenix.Utilities.Editor.dll",
+        "DOTween.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "EDITOR_COROUTINES"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.editorcoroutines",
+            "expression": "",
+            "define": "EDITOR_COROUTINES"
+        }
+    ],
+    "noEngineReferences": false
+}

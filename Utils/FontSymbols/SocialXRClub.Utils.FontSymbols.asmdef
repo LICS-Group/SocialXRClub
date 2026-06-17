@@ -1,0 +1,25 @@
+{
+    "name": "SocialXRClub.Utils.FontSymbols",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.NativeUtils",
+        "Unity.TextMeshPro",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.Utils",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.VisualPresets",
+        "SocialXRClub.AssetTranslation",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.Utils.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

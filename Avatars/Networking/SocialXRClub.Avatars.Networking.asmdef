@@ -1,0 +1,32 @@
+﻿{
+  "name": "SocialXRClub.Avatars.Networking",
+  "rootNamespace": "",
+  "references": [
+    "SocialXRClub.Networking",
+    "FishNet.Runtime",
+    "PurrNet.Runtime",
+    "SocialXRClub.Avatars",
+    "SocialXRClub.XRTools",
+    "SocialXRClub.Core",
+    "SocialXRClub.AssetTranslation",
+    "SocialXRClub.Utils",
+    "SocialXRClub.NativeUtils",
+    "SocialXRClub.AppLoading",
+    "Unity.XR.Interaction.Toolkit",
+    "SocialXRClub.ServiceHub",
+    "UniTask",
+    "SocialXRClub.Input",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.VisualPresets",
+    "SocialXRClub.UIElements"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

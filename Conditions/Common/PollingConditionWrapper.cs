@@ -1,0 +1,38 @@
+﻿// Author: Michal Petr
+// Created: 27.05.2026
+
+using System;
+using SocialXRClub.Utils.Cysharp;
+using R3;
+using UnityEngine;
+
+namespace SocialXRClub.Conditions
+{
+    [Serializable]
+    public class PollingConditionWrapper : ABaseCondition
+    {
+        [SerializeReference]
+        private ICondition _Condition;
+        
+        [SerializeField]
+        private TimingPreset _Timing;
+        
+        private IDisposable _observingSubscription;
+        
+        public override bool Evaluate() => _Condition != null && _Condition.Evaluate();
+
+        public override void InitializeObserving()
+        {
+            _observingSubscription = Observable
+                .Interval(_Timing.TimeStep, _Timing.TimeProvider)
+                .Select(_ => Evaluate())
+                .DistinctUntilChanged()
+                .Subscribe(_ => InvokeStateChanged());
+        }
+
+        public override void TerminateObserving()
+        {
+            _observingSubscription?.Dispose();
+        }
+    }
+}

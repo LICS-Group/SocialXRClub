@@ -1,0 +1,36 @@
+{
+    "name": "SocialXRClub.Replay",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "SocialXRClub.Utils",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.AssetTranslation",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.Time",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.DataStructures",
+        "FishNet.Runtime",
+        "SocialXRClub.Utils.Cysharp",
+        "SocialXRClub.Core",
+        "SocialXRClub.UIElements.RecyclableScroller"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": ["MEMORY_PACK"],
+    "versionDefines": [
+        {
+            "name": "com.cysharp.memorypack",
+            "expression": "",
+            "define": "MEMORY_PACK"
+        }
+    ],
+    "noEngineReferences": false
+}

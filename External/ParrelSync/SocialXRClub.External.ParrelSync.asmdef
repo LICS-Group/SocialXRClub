@@ -1,0 +1,33 @@
+{
+    "name": "SocialXRClub.External.ParrelSync",
+    "rootNamespace": "",
+    "references": [
+        "ParrelSync",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.Utils",
+        "Newtonsoft.Json.UnityConverters",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.External.ToolbarExtensions",
+        "SocialXRClub.Utils.Json",
+        "SocialXRClub.EditorUtils"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "PARREL_SYNC"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.veriorpies.parrelsync",
+            "expression": "",
+            "define": "PARREL_SYNC"
+        }
+    ],
+    "noEngineReferences": false
+}

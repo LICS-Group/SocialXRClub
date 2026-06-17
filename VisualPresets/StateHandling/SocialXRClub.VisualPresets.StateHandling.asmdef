@@ -1,0 +1,21 @@
+{
+    "name": "SocialXRClub.VisualPresets.StateHandling",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.VisualPresets",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.AssetTranslation",
+        "SocialXRClub.Utils.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

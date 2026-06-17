@@ -1,0 +1,36 @@
+﻿// Author: František Holubec
+// Created: 05.09.2025
+
+using SocialXRClub.Core;
+using SocialXRClub.VisualPresets.Switchers;
+using UnityEngine;
+
+namespace SocialXRClub.Environment.SceneSetup
+{
+    public class SceneSetupController : MonoBehaviour
+    {
+        [SerializeField]
+        private VisualSwitcher _Visual;
+
+        public void ApplyDefinition(SceneSetupDefinition definition)
+        {
+            _Visual?.Apply(definition.Visual);
+        }
+        
+        private void OnEnable()
+        {
+            if (AppCore.Services.TryGet<SceneSetupManager>(out var sceneSetupManager))
+            {
+                sceneSetupManager.RegisterSceneController(this);
+            }
+        }
+
+        private void OnDisable()
+        {
+            if (AppCore.Services.TryGet<SceneSetupManager>(out var sceneSetupManager))
+            {
+                sceneSetupManager.UnregisterSceneController(this);
+            }
+        }
+    }
+}

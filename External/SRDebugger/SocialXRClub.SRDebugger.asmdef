@@ -1,0 +1,28 @@
+{
+  "name": "SocialXRClub.SRDebugger",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "StompyRobot.SRDebugger",
+    "SocialXRClub.XRTools",
+    "SocialXRClub.Input",
+    "SocialXRClub.NativeUtils",
+    "SocialXRClub.OdinExtensions",
+    "Unity.XR.Interaction.Toolkit"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.cysharp.unitask",
+      "expression": "",
+      "define": "UNITASK"
+    }
+  ],
+  "noEngineReferences": false
+}

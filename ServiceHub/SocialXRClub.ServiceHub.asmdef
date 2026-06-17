@@ -1,0 +1,26 @@
+{
+    "name": "SocialXRClub.ServiceHub",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "SocialXRClub.Core",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.Http",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.Time",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.Conditions",
+        "SocialXRClub.Console",
+        "SocialXRClub.UIElements"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

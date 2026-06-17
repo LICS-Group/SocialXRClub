@@ -1,0 +1,40 @@
+{
+    "name": "SocialXRClub.Localization.Editor",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "SocialXRClub.NativeUtils",
+        "Unity.Localization",
+        "Unity.Localization.Editor",
+        "SocialXRClub.OdinExtensions",
+        "Sirenix.OdinInspector.Modules.UnityLocalization.Editor",
+        "SocialXRClub.External.ToolbarExtensions",
+        "SocialXRClub.EditorUtils"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Sirenix.OdinInspector.Editor.dll",
+        "Sirenix.OdinValidator.Editor.dll",
+        "Sirenix.OdinInspector.Attributes.dll",
+        "Sirenix.Utilities.dll",
+        "Sirenix.Utilities.Editor.dll",
+        "Unity.Localization.ThirdParty.Editor.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_LOCALIZATION"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.localization",
+            "expression": "",
+            "define": "UNITY_LOCALIZATION"
+        }
+    ],
+    "noEngineReferences": false
+}

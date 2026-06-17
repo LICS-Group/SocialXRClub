@@ -1,0 +1,21 @@
+{
+    "name": "SocialXRClub.Core",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.External.DomainReloadHelper",
+        "SocialXRClub.External.Promises",
+        "UniTask",
+        "SocialXRClub.NativeUtils",
+        "Unity.TextMeshPro",
+        "SocialXRClub.OdinExtensions"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

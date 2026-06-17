@@ -1,0 +1,54 @@
+{
+    "name": "SocialXRClub.XRTools",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.Core",
+        "SocialXRClub.OdinExtensions",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.Interaction.Toolkit.Editor",
+        "Unity.XR.Hands",
+        "SocialXRClub.OdinExtensions.Editor",
+        "SocialXRClub.AppLoading",
+        "UniTask",
+        "R3.Unity",
+        "Unity.XR.CoreUtils",
+        "SocialXRClub.External.ToolbarExtensions",
+        "Unity.TextMeshPro",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.DataStructures",
+        "Unity.Mathematics",
+        "Unity.InputSystem",
+        "SocialXRClub.ScriptableArchitecture",
+        "SocialXRClub.Utils",
+        "SocialXRClub.Conditions",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.External.DomainReloadHelper",
+        "Unity.XR.Hands.Samples.Gestures",
+        "SocialXRClub.View",
+        "SocialXRClub.Input"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "XR_INTERACTION_TOOLKIT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "",
+            "define": "XR_INTERACTION_TOOLKIT"
+        },
+        {
+            "name": "com.unity.xr.hands",
+            "expression": "",
+            "define": "XR_HANDS"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,24 @@
+{
+    "name": "SocialXRClub.Utils.Json",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "Newtonsoft.Json.UnityConverters"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "jillejr.newtonsoft.json-for-unity.converters",
+            "expression": "",
+            "define": "JSON_UNITY_CONVERTERS"
+        }
+    ],
+    "noEngineReferences": false
+}

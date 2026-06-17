@@ -1,0 +1,22 @@
+{
+    "name": "SocialXRClub.ScriptableArchitecture",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.External.DomainReloadHelper",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.DataStructures"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,23 @@
+﻿{
+  "name": "SocialXRClub.Replay.Network",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "FishNet.Runtime",
+    "PurrNet.Runtime",
+    "SocialXRClub.External.Signals",
+    "SocialXRClub.Replay",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.Core",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

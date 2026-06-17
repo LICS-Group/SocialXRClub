@@ -1,0 +1,17 @@
+{
+    "name": "SocialXRClub.External.SelectionHistory",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.External.DomainReloadHelper",
+        "SocialXRClub.OdinExtensions"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

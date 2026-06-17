@@ -1,0 +1,52 @@
+﻿// Author: Michal Petr
+// Created: 21.05.2026
+
+using System;
+using SocialXRClub.ServiceHub.Auth;
+using Newtonsoft.Json;
+using PurrNet.Packing;
+using UnityEngine;
+
+namespace SocialXRClub.Networking.Players
+{
+    [Serializable]
+    [JsonObject(MemberSerialization.OptIn)]
+    public class NetworkUserInfo : IPackedAuto
+    {
+        [JsonProperty("id")]
+        [SerializeField]
+        private string _Id;
+
+        [JsonProperty("email")]
+        [SerializeField]
+        private string _Email;
+
+        [JsonProperty("name")]
+        [SerializeField]
+        private string _Name;
+
+        public string Id => _Id;
+        public string Email => _Email;
+        public string Name => _Name;
+
+        public NetworkUserInfo(string id, string email, string name)
+        {
+            _Id = id;
+            _Email = email;
+            _Name = name;
+        }
+        
+        public static NetworkUserInfo FromAuthUserInfo(AuthUserInfo info)
+        {
+            return new NetworkUserInfo(info.Id, info.Email, info.Name);
+        }
+        
+        public static NetworkUserInfo CreateAnonymous(string name = null)
+        {
+            var id = Guid.NewGuid().ToString();
+            if (string.IsNullOrWhiteSpace(name))
+                name = $"Anonymous-{id[..4]}";
+            return new NetworkUserInfo(id, "", name);
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "name": "SocialXRClub.Tweening.StateHandling",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.Tweening",
+        "SocialXRClub.NativeUtils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

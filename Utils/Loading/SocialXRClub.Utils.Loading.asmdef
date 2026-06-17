@@ -1,0 +1,25 @@
+{
+    "name": "SocialXRClub.Utils.Loading",
+    "rootNamespace": "",
+    "references": [
+        "SocialXRClub.Core",
+        "SocialXRClub.Tweening",
+        "UniTask",
+        "UniTask.DOTween"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": ["DOTWEEN", "UNITASK", "UNITASK_DOTWEEN_SUPPORT"],
+    "versionDefines": [
+        {
+            "name": "com.cysharp.unitask",
+            "expression": "",
+            "define": "UNITASK"
+        }
+    ],
+    "noEngineReferences": false
+}

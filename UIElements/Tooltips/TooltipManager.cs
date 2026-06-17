@@ -1,0 +1,82 @@
+﻿// Author: Michal Petr
+// Created: 09.03.2026
+
+using System;
+using System.Collections.Generic;
+using SocialXRClub.VisualPresets.Presets;
+using UnityEngine;
+
+namespace SocialXRClub.UIElements.Tooltips
+{
+    public class TooltipManager : MonoBehaviour
+    {
+        [SerializeField]
+        private List<TooltipDisplay> _Displays;
+        
+        [SerializeField]
+        private Canvas _ParentCanvas;
+        
+        [SerializeField]
+        private RectTransform _TooltipRoot;
+        
+        private Queue<TooltipDisplay> AvailableDisplays { get; set; }
+
+        private void Awake()
+        {
+            if (_ParentCanvas == null)
+                _ParentCanvas = GetComponentInParent<Canvas>();
+            
+            if (_TooltipRoot == null)
+                _TooltipRoot = transform as RectTransform;
+            
+            AvailableDisplays = new Queue<TooltipDisplay>(_Displays.Count);
+            foreach (var display in _Displays)
+            {
+                display.gameObject.SetActive(false);
+                display.transform.SetParent(_TooltipRoot, false);
+                AvailableDisplays.Enqueue(display);
+            }
+        }
+        
+        public IDisposable ShowTooltip(VisualPreset preset, RectTransform target, TooltipPlacement preferredPlacement)
+        {
+            if (!AvailableDisplays.TryDequeue(out var display))
+            {
+                Debug.LogWarning("No available tooltip displays in the pool!");
+                return null;
+            }
+            
+            display.transform.SetAsLastSibling();
+            display.ShowTooltip(preset, target, _ParentCanvas, preferredPlacement);
+            
+            return new TooltipHandle(this, display);
+        }
+        
+        private void ReleaseTooltip(TooltipDisplay display)
+        {
+            if (display == null || !display.gameObject.activeSelf) 
+                return; 
+            
+            display.HideTooltip();
+            display.gameObject.SetActive(false);
+            AvailableDisplays.Enqueue(display);
+        }
+        
+        private readonly struct TooltipHandle : IDisposable
+        {
+            private readonly TooltipManager _manager;
+            private readonly TooltipDisplay _display;
+
+            public TooltipHandle(TooltipManager manager, TooltipDisplay display)
+            {
+                _manager = manager;
+                _display = display;
+            }
+
+            public void Dispose()
+            {
+                if (_manager != null) _manager.ReleaseTooltip(_display);
+            }
+        }
+    }
+}

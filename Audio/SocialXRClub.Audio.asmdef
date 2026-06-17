@@ -1,0 +1,47 @@
+{
+    "name": "SocialXRClub.Audio",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Adrenak.UniVoice.Runtime",
+        "Adrenak.UniMic.Runtime",
+        "Adrenak.BRW",
+        "Unity.TextMeshPro",
+        "SocialXRClub.Core",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.Networking",
+        "FishNet.Runtime",
+        "PurrNet.Runtime",
+        "SocialXRClub.Utils",
+        "SocialXRClub.Time",
+        "SocialXRClub.StateHandling",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.Replay",
+        "SocialXRClub.Utils.Cysharp",
+        "SocialXRClub.External.Promises"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNIVOICE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.adrenak.univoice",
+            "expression": "",
+            "define": "UNIVOICE"
+        },
+        {
+            "name": "dev.purrnet.purrnet",
+            "expression": "",
+            "define": "PURRNET"
+        }
+    ],
+    "noEngineReferences": false
+}

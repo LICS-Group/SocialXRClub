@@ -1,0 +1,10 @@
+﻿// Author: Michal Petr
+// Created: 29.10.2025
+
+namespace SocialXRClub.VisualPresets.VisualIDs
+{
+    public class SpriteVisualID : ABaseVisualID
+    {
+        
+    }
+}

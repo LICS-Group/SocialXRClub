@@ -1,0 +1,20 @@
+{
+    "name": "SocialXRClub.View",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "SocialXRClub.Core",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.AppLoading",
+        "SocialXRClub.DataStructures"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,28 @@
+{
+    "name": "SocialXRClub.DataStructures",
+    "rootNamespace": "",
+    "references": [
+        "DOTween.Modules",
+        "UniTask",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.External.DomainReloadHelper",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.External.Signals",
+        "SocialXRClub.Utils.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "Sirenix.OdinInspector.Attributes.dll",
+        "Sirenix.OdinInspector.Editor.dll",
+        "Sirenix.Utilities.dll",
+        "Sirenix.Utilities.Editor.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

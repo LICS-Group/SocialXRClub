@@ -1,0 +1,19 @@
+﻿{
+  "name": "SocialXRClub.Console",
+  "rootNamespace": "",
+  "references": [
+    "SocialXRClub.Core",
+    "UniTask",
+    "SocialXRClub.OdinExtensions",
+    "SocialXRClub.NativeUtils"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,23 @@
+{
+    "name": "SocialXRClub.StateHandling",
+    "rootNamespace": "",
+    "references": [
+        "Unity.TextMeshPro",
+        "SocialXRClub.DataStructures",
+        "SocialXRClub.EditorUtils",
+        "SocialXRClub.NativeUtils",
+        "SocialXRClub.OdinExtensions",
+        "SocialXRClub.Utils",
+        "FishNet.Runtime",
+        "PurrNet.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
